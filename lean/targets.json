@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011606-C706-JoinedUnionsOfEvenCliquesHaveExactPartitionNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "bd605855a384104fc0b3882dfd57c4df568a4a741ae3fab634144af721a51bfd",
+      "source": {
+        "revision": "b79160d0d5b7a213b45b6afdd9d7bda7326f17a1",
+        "path": "README.md",
+        "sha256": "760c7928cb0c03ed3125188ad128ab793e7b77b8eab7ea845a5f50748aae59bb",
+        "authors": [
+          "Bo Ning"
+        ],
+        "locator": "Section 3.1, definition of the join of the two cluster graphs, and Proposition 3.1, pp. 3–4, the clique partition assertion.",
+        "prior_credit": "Bo Ning proved the lower bound by counting edges across the join and attained it using a one-factorization of the even cliques."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $s$ be a positive even integer and $h$ a positive integer with $h\\ge s-1$. Form $G$ by taking on each of two sides a disjoint union of $h$ copies of $K_s$ and adding all edges between the sides. The least number of cliques in an edge partition of $G$ is $$h^2s^2-\\frac{3hs(s-1)}{2}.$$",
+          "title": "The exact clique partition number of a join of two unions of even cliques",
+          "value": "The exact value gives a lower bound on the least universal clique count at the edge densities of this family."
+        },
+        "zh": {
+          "statement": "设 $s$ 为正偶数，$h$ 为满足 $h\\ge s-1$ 的正整数。构造图 $G$，每侧由 $h$ 个互不相交的 $K_s$ 组成，并加入所有跨侧边。将 $G$ 的边集划分成团所需的最少团数为 $$h^2s^2-\\frac{3hs(s-1)}{2}.$$",
+          "title": "两侧偶阶团簇联结图的精确团划分数",
+          "value": "这个精确值为相应边数下适用于所有图的最小团数上界提供了下界。"
+        }
+      }
+    }
+  }
 }
